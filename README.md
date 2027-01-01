@@ -14,16 +14,17 @@
 
   <br/>
 
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=760&lines=Cybersecurity+%40+USF+%7C+4.0+GPA+%F0%9F%8E%93;Detection+Engineering+%2B+SOC+%F0%9F%9B%A1%EF%B8%8F;Cloud+Security+%2B+Network+Research+%F0%9F%94%8D"/>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=760&lines=Cybersecurity+%40+USF+%7C+3.93+GPA+%F0%9F%8E%93;Detection+Engineering+%2B+SOC+%F0%9F%9B%A1%EF%B8%8F;Cloud+Security+%2B+Network+Research+%F0%9F%94%8D"/>
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="">
 
 ## 👋 About Me
 
-I'm a Cybersecurity student at the University of South Florida with a **4.0 GPA**, expected to graduate in May 2028. I build detection systems, replay real traffic, and test whether security controls catch the behaviors they claim to catch.
+I'm a Cybersecurity student at the University of South Florida with a **3.93 GPA**, expected to graduate in May 2028. I build detection systems, replay real traffic, and test whether security controls catch the behaviors they claim to catch.
 
 🎓 B.S. Cybersecurity at USF · Expected May 2028<br/>
+💼 Incoming Security Analyst Intern at Cyber Florida · Starts Jan 11, 2027<br/>
 🛡️ CompTIA Security+ (SY0-701) · Google Cybersecurity Professional Certificate<br/>
 🏆 Perfect score, solo competitor in Dragos CTF 2026 (ICS/OT forensics; 1,000+ teams)<br/>
 🔬 2nd Place, STEM, APSU Research Symposium · Selected for Tennessee Posters at the Capitol<br/>
